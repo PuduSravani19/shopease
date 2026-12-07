@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import { fetchProducts } from '../features/products/productsSlice'
-import ProductCard from '../components/ProductCard'
+import ProductCard from '../components/productCard'
 import Navbar from '../components/Navbar'
 
 const CATEGORIES = ['All', 'Electronics', 'Clothing', 'Books', 'Sports', 'Home', 'Other']
